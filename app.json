@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Sabores",
+    "slug": "sabores-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "sabores",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": { "supportsTablet": true },
+    "android": {},
+    "plugins": ["expo-router"]
+  }
+}

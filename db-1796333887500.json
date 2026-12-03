@@ -1,0 +1,198 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Desayunos",
+      "emoji": "🍳"
+    },
+    {
+      "id": 2,
+      "name": "Almuerzos",
+      "emoji": "🍝"
+    },
+    {
+      "id": 3,
+      "name": "Postres",
+      "emoji": "🍰"
+    },
+    {
+      "id": 4,
+      "name": "Snacks",
+      "emoji": "🥑"
+    }
+  ],
+  "recipes": [
+    {
+      "id": 1,
+      "categoryId": 1,
+      "name": "Tostadas con aguacate",
+      "emoji": "🍞",
+      "time": 10,
+      "difficulty": "Fácil",
+      "description": "Un desayuno rápido, fresco y lleno de energía.",
+      "ingredients": [
+        "2 rebanadas de pan",
+        "1 aguacate maduro",
+        "Jugo de limón",
+        "Sal y pimienta"
+      ],
+      "steps": [
+        "Tuesta el pan.",
+        "Machaca el aguacate con limón, sal y pimienta.",
+        "Unta sobre el pan y sirve."
+      ]
+    },
+    {
+      "id": 2,
+      "categoryId": 1,
+      "name": "Panqueques",
+      "emoji": "🥞",
+      "time": 20,
+      "difficulty": "Fácil",
+      "description": "Esponjosos y perfectos para un fin de semana.",
+      "ingredients": [
+        "1 taza de harina",
+        "1 huevo",
+        "1 taza de leche",
+        "1 cda de azúcar",
+        "Mantequilla"
+      ],
+      "steps": [
+        "Mezcla todos los ingredientes hasta tener una masa suave.",
+        "Calienta una sartén con mantequilla.",
+        "Cocina un cucharón de masa por lado hasta que dore."
+      ]
+    },
+    {
+      "id": 3,
+      "categoryId": 2,
+      "name": "Arroz con pollo",
+      "emoji": "🍗",
+      "time": 45,
+      "difficulty": "Media",
+      "description": "Un clásico de casa que alimenta a toda la familia.",
+      "ingredients": [
+        "2 tazas de arroz",
+        "500 g de pollo",
+        "1 zanahoria",
+        "1/2 taza de arvejas",
+        "Cebolla y ajo",
+        "Caldo de pollo"
+      ],
+      "steps": [
+        "Sofríe la cebolla y el ajo.",
+        "Agrega el pollo en trozos y dóralo.",
+        "Añade arroz, verduras y caldo.",
+        "Cocina tapado a fuego bajo 20 minutos."
+      ]
+    },
+    {
+      "id": 4,
+      "categoryId": 2,
+      "name": "Pasta al pesto",
+      "emoji": "🍝",
+      "time": 20,
+      "difficulty": "Fácil",
+      "description": "Pasta con salsa verde de albahaca lista en minutos.",
+      "ingredients": [
+        "250 g de pasta",
+        "1 taza de albahaca",
+        "1/4 taza de nueces",
+        "Queso rallado",
+        "Aceite de oliva",
+        "1 diente de ajo"
+      ],
+      "steps": [
+        "Cocina la pasta en agua con sal.",
+        "Licúa albahaca, nueces, ajo, queso y aceite.",
+        "Mezcla la salsa con la pasta caliente."
+      ]
+    },
+    {
+      "id": 5,
+      "categoryId": 3,
+      "name": "Brownies",
+      "emoji": "🍫",
+      "time": 40,
+      "difficulty": "Fácil",
+      "description": "Húmedos por dentro y crujientes por fuera.",
+      "ingredients": [
+        "200 g de chocolate",
+        "100 g de mantequilla",
+        "2 huevos",
+        "3/4 taza de azúcar",
+        "1/2 taza de harina"
+      ],
+      "steps": [
+        "Derrite el chocolate con la mantequilla.",
+        "Mezcla con huevos y azúcar.",
+        "Agrega la harina.",
+        "Hornea 25 minutos a 180 °C."
+      ]
+    },
+    {
+      "id": 6,
+      "categoryId": 3,
+      "name": "Flan de vainilla",
+      "emoji": "🍮",
+      "time": 60,
+      "difficulty": "Media",
+      "description": "Cremoso, con caramelo dorado encima.",
+      "ingredients": [
+        "4 huevos",
+        "1 lata de leche condensada",
+        "1 lata de leche evaporada",
+        "1 cda de vainilla",
+        "Azúcar para el caramelo"
+      ],
+      "steps": [
+        "Prepara el caramelo y cubre el molde.",
+        "Licúa los demás ingredientes.",
+        "Vierte en el molde y cocina a baño maría 45 minutos.",
+        "Enfría antes de desmoldar."
+      ]
+    },
+    {
+      "id": 7,
+      "categoryId": 4,
+      "name": "Guacamole",
+      "emoji": "🥑",
+      "time": 10,
+      "difficulty": "Fácil",
+      "description": "Ideal para acompañar con nachos o tacos.",
+      "ingredients": [
+        "2 aguacates",
+        "1/2 cebolla",
+        "1 tomate",
+        "Cilantro",
+        "Limón",
+        "Sal"
+      ],
+      "steps": [
+        "Machaca los aguacates.",
+        "Pica la cebolla, el tomate y el cilantro.",
+        "Mezcla todo con limón y sal."
+      ]
+    },
+    {
+      "id": 8,
+      "categoryId": 4,
+      "name": "Empanadas de queso",
+      "emoji": "🥟",
+      "time": 35,
+      "difficulty": "Media",
+      "description": "Crujientes y rellenas de queso derretido.",
+      "ingredients": [
+        "Discos para empanada",
+        "300 g de queso",
+        "1 huevo",
+        "Aceite para freír"
+      ],
+      "steps": [
+        "Rellena cada disco con queso.",
+        "Cierra y sella los bordes con un tenedor.",
+        "Fríe hasta que estén doradas."
+      ]
+    }
+  ]
+}
